@@ -274,7 +274,7 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.NETCore.App.Host.linux-x64",
-            "version": "[9.0.19, 9.0.19]"
+            "version": "[9.0.23, 9.0.23]"
           }
         ],
         "frameworkReferences": {
@@ -282,7 +282,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/10.0.111/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/10.0.116/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
