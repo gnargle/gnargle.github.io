@@ -7,7 +7,14 @@
     <language>en-GB</language>
     <link href="https://athene.gay/feed.xml" rel="self" type="application/rss+xml" xmlns="http://www.w3.org/2005/Atom" />
     <item>
-      <title>The Second Annual 'What Athene Played and Watched This Year' List: TV</title>
+      <title>The Second Annual 'What Athene Played and Watched This Year' List: GAMES</title>
+      <description>Once again, the transsexual instinct to record everything you have played/watched/enjoyed that year has overtaken me. Next up: video games.</description>
+      <pubDate>Mon, 28 Dec 2026 18:30:00 GMT</pubDate>
+      <link>https://athene.gay/entries/2026oftheyear2.html</link>
+      <guid isPermaLink="true">https://athene.gay/entries/2026oftheyear2.html</guid>
+    </item>
+    <item>
+      <title>The Second Annual 'What Athene Played and Watched This Year' List: TV SHOWS</title>
       <description>Once again, the transsexual instinct to record everything you have played/watched/enjoyed that year has overtaken me. Today, we're talking TV.</description>
       <pubDate>Sat, 26 Dec 2026 18:30:00 GMT</pubDate>
       <link>https://athene.gay/entries/2026oftheyear.html</link>
@@ -141,14 +148,6 @@
       <pubDate>Thu, 20 Feb 2025 00:00:00 GMT</pubDate>
       <link>https://athene.gay/entries/srb2.html</link>
       <guid isPermaLink="true">https://athene.gay/entries/srb2.html</guid>
-    </item>
-    <item>
-      <title>Youbeat</title>
-      <description>A while ago, I wanted to adapt arcade game Jubeat for home play,
-                using a device called a launchpad.</description>
-      <pubDate>Tue, 28 Jan 2025 00:00:00 GMT</pubDate>
-      <link>https://athene.gay/projects/youbeat.html</link>
-      <guid isPermaLink="true">https://athene.gay/projects/youbeat.html</guid>
     </item>
   </channel>
 </rss>
