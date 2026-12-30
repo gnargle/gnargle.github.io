@@ -7,6 +7,13 @@
     <language>en-GB</language>
     <link href="https://athene.gay/feed.xml" rel="self" type="application/rss+xml" xmlns="http://www.w3.org/2005/Atom" />
     <item>
+      <title>The Second Annual 'What Athene Played and Watched This Year' List: MOVIES</title>
+      <description>Once again, the transsexual instinct to record everything you have played/watched/enjoyed that year has overtaken me. Finally, we're going to da movies baby.</description>
+      <pubDate>Wed, 30 Dec 2026 18:30:00 GMT</pubDate>
+      <link>https://athene.gay/entries/2026oftheyear3.html</link>
+      <guid isPermaLink="true">https://athene.gay/entries/2026oftheyear3.html</guid>
+    </item>
+    <item>
       <title>The Second Annual 'What Athene Played and Watched This Year' List: GAMES</title>
       <description>Once again, the transsexual instinct to record everything you have played/watched/enjoyed that year has overtaken me. Next up: video games.</description>
       <pubDate>Mon, 28 Dec 2026 18:30:00 GMT</pubDate>
@@ -141,13 +148,6 @@
       <pubDate>Thu, 27 Feb 2025 00:00:00 GMT</pubDate>
       <link>https://athene.gay/diversions/hentaigames.html</link>
       <guid isPermaLink="true">https://athene.gay/diversions/hentaigames.html</guid>
-    </item>
-    <item>
-      <title>The Twenty-Six Year Old Fangame</title>
-      <description>SRB2 first came out when I was five. I've been playing it since I was 12. It still rules.</description>
-      <pubDate>Thu, 20 Feb 2025 00:00:00 GMT</pubDate>
-      <link>https://athene.gay/entries/srb2.html</link>
-      <guid isPermaLink="true">https://athene.gay/entries/srb2.html</guid>
     </item>
   </channel>
 </rss>
